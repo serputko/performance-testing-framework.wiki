@@ -1,4 +1,3 @@
-## BackendJob
 To run jmeter demo script: **Open BackendJob -> Build with Parameters -> Set build parameters -> Select scenario -> Build**
 ![](https://github.com/serputko/performance-testing-framework/blob/master/docs/img/jenkins_backendjob_run.png)
 
