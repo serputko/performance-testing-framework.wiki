@@ -1,0 +1,1 @@
+![](https://github.com/serputko/performance-testing-framework/blob/master/docs/img/Framework%20structure.png)
